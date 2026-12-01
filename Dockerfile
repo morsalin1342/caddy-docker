@@ -14,7 +14,7 @@ RUN CGO_ENABLED=1 \
     --with github.com/mholt/caddy-ratelimit@v0.1.0 \
     --with github.com/dunglas/caddy-cbrotli@v1.0.1 \
     --with github.com/caddy-dns/vultr@v0.0.0-20250723121531-55bf3e9768be \
-    --with github.com/caddy-dns/azure@v0.6.0 \
+    --with github.com/caddy-dns/azure@v0.7.0 \
     --with github.com/caddy-dns/googleclouddns@v1.1.0 \
     --with github.com/caddy-dns/digitalocean@v0.0.0-20250606074528-04bde2867106 \
     --with github.com/caddy-dns/cloudflare@v0.2.4 \

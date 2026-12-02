@@ -83,7 +83,7 @@ This image extends the official Caddy image with the following plugins:
         *   `github.com/darkweak/storages/simplefs/caddy` (file-based, v0.0.23)
 *   **DNS Providers for ACME TLS**:
     *   `github.com/caddy-dns/vultr` (v0.0.0-20250723121531)
-    *   `github.com/caddy-dns/azure` (v0.6.0)
+    *   `github.com/caddy-dns/azure` (v0.7.0)
     *   `github.com/caddy-dns/googleclouddns` (v1.1.0)
     *   `github.com/caddy-dns/digitalocean` (v0.0.0-20250606074528)
     *   `github.com/caddy-dns/cloudflare` (v0.2.4)

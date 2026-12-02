@@ -25,7 +25,7 @@ RUN CGO_ENABLED=1 \
     --with github.com/darkweak/storages/simplefs/caddy@v0.0.23 \
     --replace golang.org/x/net=golang.org/x/net@v0.63.0
 
-FROM caddy:2.11.9@sha256:4851e54a46b206517c574821bb5cc67f170d2156041e9fbc4c9193b45e84a75b
+FROM caddy:2.11.9@sha256:4851e54a46b206517c574821bb5cc67f170d2156041e9fbc4c9193b45e84a75b AS runtime
 
 # licenses is empty on purpose. The repository's own files are MIT, but the image
 # combines software under many licences (the README's Licence section names the main
